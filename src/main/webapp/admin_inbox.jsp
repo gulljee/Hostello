@@ -413,7 +413,7 @@
             <span>Welcome, <b style="text-transform: capitalize;"><%= admin.getFullName() %></b></span>
             <a href="dashboard.jsp" class="btn-back">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="14" height="14">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
                 </svg>
                 Dashboard
             </a>
@@ -427,7 +427,7 @@
             <div class="sidebar-header">
                 <div class="sidebar-title">
                     <svg style="display:inline;width:16px;height:16px;vertical-align:-2px;margin-right:6px;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20 12C20 16.4183 16.4183 20 12 20C10.5937 20 9.27223 19.6372 8.12398 19C7.53267 18.6719 4.48731 20.4615 3.99998 20C3.44096 19.4706 5.4583 16.6708 5.07024 16C4.38956 14.8233 3.99999 13.4571 3.99999 12C3.99999 7.58172 7.58171 4 12 4C16.4183 4 20 7.58172 20 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M20 12C20 16.4183 16.4183 20 12 20C10.5937 20 9.27223 19.6372 8.12398 19C7.53267 18.6719 4.48731 20.4615 3.99998 20C3.44096 19.4706 5.4583 16.6708 5.07024 16C4.38956 14.8233 3.99999 13.4571 3.99999 12C3.99999 7.58172 7.58171 4 12 4C16.4183 4 20 7.58172 20 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
                     </svg>
                     Student Inbox
                 </div>
@@ -447,7 +447,7 @@
                     <div class="no-students">
                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="display:block;margin:0 auto 10px;">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
                         </svg>
                         No student messages yet
                     </div>
@@ -482,7 +482,7 @@
                 <div class="empty-panel">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
-                              d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                              d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
                     </svg>
                     <h3>Select a Conversation</h3>
                     <p>Choose a student from the left panel to view and reply to their complaints.</p>
@@ -492,7 +492,7 @@
                 <div class="chat-panel-header">
                     <button class="mobile-back-btn" onclick="history.back()" title="Back to inbox">
                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="14" height="14">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
                         </svg>
                         Inbox
                     </button>
@@ -518,7 +518,7 @@
                     <% if (messages == null || messages.isEmpty()) { %>
                         <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;color:#94a3b8;">
                             <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width:48px;height:48px;opacity:0.3;">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
                             </svg>
                             <p style="font-size:0.85rem;">No messages yet. Be the first to respond!</p>
                         </div>
@@ -554,7 +554,7 @@
                                                     <div class="file-icon">
                                                         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="18" height="18">
                                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                                                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
                                                         </svg>
                                                     </div>
                                                     <div class="file-info">
@@ -577,7 +577,7 @@
                 <!-- Input -->
                 <div class="chat-input-area">
                     <div id="adminAttachPreview">
-                        <span id="adminPreviewIcon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg></span>
+                        <span id="adminPreviewIcon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"></path></svg></span>
                         <span class="p-name" id="adminPreviewName">file</span>
                         <span class="p-remove" onclick="removeAdminAttach()">✕</span>
                     </div>
@@ -591,13 +591,13 @@
                             <div class="admin-attach-btn" id="adminAttachBtn" onclick="toggleAdminMenu(event)">
                                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                          d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/>
+                                          d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"></path>
                                 </svg>
                                 <div class="admin-attach-menu" id="adminAttachMenu">
-                                    <div class="attach-item" onclick="adminTriggerFile('image/*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg> Photo</div>
-                                    <div class="attach-item" onclick="adminTriggerFile('video/*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14v-4zM5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg> Video</div>
-                                    <div class="attach-item" onclick="adminTriggerFile('.pdf,.doc,.docx,.xls,.xlsx,.txt')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg> Document</div>
-                                    <div class="attach-item" onclick="adminTriggerFile('*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg> Any File</div>
+                                    <div class="attach-item" onclick="adminTriggerFile('image/*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg> Photo</div>
+                                    <div class="attach-item" onclick="adminTriggerFile('video/*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14v-4zM5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg> Video</div>
+                                    <div class="attach-item" onclick="adminTriggerFile('.pdf,.doc,.docx,.xls,.xlsx,.txt')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg> Document</div>
+                                    <div class="attach-item" onclick="adminTriggerFile('*')"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"></path></svg> Any File</div>
                                 </div>
                             </div>
 
@@ -614,7 +614,7 @@
                             <button type="submit" class="admin-send-btn">
                                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                          d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                                          d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
                                 </svg>
                             </button>
                         </div>
@@ -656,9 +656,9 @@
             const p = document.getElementById('adminAttachPreview');
             document.getElementById('adminPreviewName').textContent = file.name;
             const t = file.type;
-            const photoSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>`;
-            const videoSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14v-4zM5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>`;
-            const docSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>`;
+            const photoSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>`;
+            const videoSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14v-4zM5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>`;
+            const docSvg = `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ico-svg" style="width:16px;height:16px;margin-right:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>`;
             document.getElementById('adminPreviewIcon').innerHTML =
                 t.startsWith('image/') ? photoSvg : t.startsWith('video/') ? videoSvg : docSvg;
             p.style.display = 'flex';

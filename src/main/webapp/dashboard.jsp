@@ -46,7 +46,7 @@
                                         <svg class="w-6 h-6 text-slate-600 group-hover:text-white transition"
                                             fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" ></path>
                                         </svg>
                                     </div>
                                     <h3 class="text-xl font-bold text-slate-900 mb-2">Manage Rooms</h3>
@@ -61,7 +61,7 @@
                                         <svg class="w-6 h-6 text-slate-600 group-hover:text-white transition"
                                             fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" ></path>
                                         </svg>
                                     </div>
                                     <h3 class="text-xl font-bold text-slate-900 mb-2">View Applications</h3>
@@ -78,7 +78,7 @@
                                                 viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <path
                                                     d="M20 12C20 16.4183 16.4183 20 12 20C10.5937 20 9.27223 19.6372 8.12398 19C7.53267 18.6719 4.48731 20.4615 3.99998 20C3.44096 19.4706 5.4583 16.6708 5.07024 16C4.38956 14.8233 3.99999 13.4571 3.99999 12C3.99999 7.58172 7.58171 4 12 4C16.4183 4 20 7.58172 20 12Z"
-                                                    stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                                                    stroke="currentColor" stroke-width="2" stroke-linejoin="round" ></path>
                                             </svg>
                                         </div>
                                         <h3 class="text-xl font-bold text-slate-900 mb-2">Inbox</h3>
@@ -97,13 +97,13 @@
                                                         <path
                                                             d="M814.946,1793.095a24,24,0,0,0-24,24h48A24,24,0,0,0,814.946,1793.095Z"
                                                             fill="none" stroke="currentColor" stroke-linecap="round"
-                                                            stroke-linejoin="round" stroke-width="4" />
+                                                            stroke-linejoin="round" stroke-width="4" ></path>
                                                         <line x2="48" transform="translate(790.946 1825.761)"
                                                             fill="none" stroke="currentColor" stroke-linecap="round"
-                                                            stroke-linejoin="round" stroke-width="4" />
+                                                            stroke-linejoin="round" stroke-width="4" ></line>
                                                         <line y2="5.667" transform="translate(814.946 1787.428)"
                                                             fill="none" stroke="currentColor" stroke-linecap="round"
-                                                            stroke-linejoin="round" stroke-width="4" />
+                                                            stroke-linejoin="round" stroke-width="4" ></line>
                                                     </g>
                                                 </svg>
                                             </div>
@@ -133,7 +133,7 @@
                                                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                                 <path stroke-linecap="round" stroke-linejoin="round"
                                                                     stroke-width="2"
-                                                                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                                                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" ></path>
                                                             </svg>
                                                         </div>
                                                         <h3 class="text-xl font-bold text-slate-900 mb-2">Book a Room
@@ -155,17 +155,17 @@
                                                                         d="M814.946,1793.095a24,24,0,0,0-24,24h48A24,24,0,0,0,814.946,1793.095Z"
                                                                         fill="none" stroke="currentColor"
                                                                         stroke-linecap="round" stroke-linejoin="round"
-                                                                        stroke-width="4" />
+                                                                        stroke-width="4" ></path>
                                                                     <line x2="48"
                                                                         transform="translate(790.946 1825.761)"
                                                                         fill="none" stroke="currentColor"
                                                                         stroke-linecap="round" stroke-linejoin="round"
-                                                                        stroke-width="4" />
+                                                                        stroke-width="4" ></line>
                                                                     <line y2="5.667"
                                                                         transform="translate(814.946 1787.428)"
                                                                         fill="none" stroke="currentColor"
                                                                         stroke-linecap="round" stroke-linejoin="round"
-                                                                        stroke-width="4" />
+                                                                        stroke-width="4" ></line>
                                                                 </g>
                                                             </svg>
                                                         </div>
@@ -191,7 +191,7 @@
                                                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                                 <path stroke-linecap="round" stroke-linejoin="round"
                                                                     stroke-width="2"
-                                                                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                                                                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" ></path>
                                                             </svg>
                                                         </div>
                                                         <h3 class="text-xl font-bold text-slate-900 mb-2">My Status</h3>
@@ -208,7 +208,7 @@
                                                                 fill="currentColor" viewBox="0 0 16 16"
                                                                 xmlns="http://www.w3.org/2000/svg">
                                                                 <path
-                                                                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" />
+                                                                    d="M2.678 11.894a1 1 0 0 1 .287.801 11 11 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8 8 0 0 0 8 14c3.996 0 7-2.807 7-6s-3.004-6-7-6-7 2.808-7 6c0 1.468.617 2.83 1.678 3.894m-.493 3.905a22 22 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a10 10 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105" ></path>
                                                             </svg>
                                                         </div>
                                                         <h3 class="text-xl font-bold text-slate-900 mb-2">Hostel Issues?
@@ -226,7 +226,7 @@
                                                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                                 <path stroke-linecap="round" stroke-linejoin="round"
                                                                     stroke-width="2"
-                                                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" ></path>
                                                             </svg>
                                                         </div>
                                                         <h3 class="text-xl font-bold text-slate-900 mb-2">My Profile

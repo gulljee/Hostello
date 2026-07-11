@@ -44,7 +44,7 @@
         <div class="flex items-center gap-2 sm:gap-4">
             <a href="dashboard.jsp" class="flex items-center gap-2 text-sm text-slate-700 font-medium border border-slate-300 px-3 sm:px-4 py-2 rounded-lg hover:bg-slate-50 transition">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="16" height="16">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
                 </svg>
                 <span class="hidden sm:inline">Back to Dashboard</span>
             </a>
@@ -115,7 +115,7 @@
 
                 <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
                     </svg>
                     <span>Capacity: <strong><%= r.getCapacity() %></strong> students</span>
                 </div>
@@ -151,9 +151,9 @@
                 <!-- Countdown ring -->
                 <div class="relative w-10 h-10 flex items-center justify-center">
                     <svg width="40" height="40" viewBox="0 0 40 40">
-                        <circle cx="20" cy="20" r="18" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+                        <circle cx="20" cy="20" r="18" fill="none" stroke="#e2e8f0" stroke-width="3"></circle>
                         <circle id="countdownRing" cx="20" cy="20" r="18" fill="none"
-                                stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                                stroke="#0f172a" stroke-width="3" stroke-linecap="round"></circle>
                     </svg>
                     <span id="countdownNum" class="absolute text-xs font-bold text-slate-700">5</span>
                 </div>

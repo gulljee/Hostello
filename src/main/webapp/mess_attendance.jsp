@@ -101,7 +101,7 @@
         <div class="flex items-center gap-2 sm:gap-4">
             <a href="dashboard.jsp" class="flex items-center gap-2 text-sm text-slate-700 font-medium border border-slate-300 px-3 sm:px-4 py-2 rounded-lg hover:bg-slate-50 transition">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="16" height="16">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
                 </svg>
                 <span class="hidden sm:inline">Back to Dashboard</span>
             </a>
@@ -263,7 +263,7 @@
                     </div>
                     <button type="submit"
                         class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2.5 rounded-lg font-medium shadow-sm transition flex items-center gap-2 text-sm">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                         Save Attendance
                     </button>
                 </div>
