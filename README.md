@@ -1,35 +1,39 @@
-# 🏨 Hostel Room Allocation System
+# 🏨 Hostello
 
-> **A comprehensive web-based platform for managing hostel room bookings, allocations, and peer ratings efficiently.**
+> **A comprehensive web-based platform for managing hostel room bookings, allocations, mess, and peer ratings efficiently.**
 
 ---
 
-## 🚀 Key Features
+## 🛑 Problem Statement
 
-### 👤 User (Student) Features
-* **🔐 Registration & Login:** Students can create a new account and log in securely to the system.
-* **✏️ Update Profile:** Users can easily update their personal details, such as phone number, city, and department.
-* **🛏️ Book Room:** View a list of available rooms and submit an application for their preferred choice.
-* **👥 Check Roommates & Ratings:** Before applying for a room, students can view the current occupants and check their peer ratings to ensure compatibility.
-* **📊 Check Status:** Track the real-time status of their room application (Pending, Approved, or Rejected).
-* **⭐ Rate Roommates:** Once allocated, students can rate their roommates on a scale of 1 to 5 stars to maintain community standards.
+While living at a government university hostel—Punjab University Boys Hostel No. 17—we faced numerous systemic challenges:
 
-### 🛠 Administrator Features
-* **🏘️ Manage Rooms:** Add new rooms, delete existing ones, and define room capacities.
-* **📄 View Applications:** Access a centralized list of all room allocation requests submitted by students.
-* **✅ Approve/Reject:** Accept or reject individual requests with a single click; the system automatically updates room capacity and availability.
-* **🔍 Room Details:** Admins can view the detailed profile of any room to see exactly which students are currently allocated there.
-* **📈 Monitor Occupancy:** Dashboard view to monitor overall hostel occupancy, showing which rooms are full and which are available.
+* **Room Allocation:** If a student needed to transfer rooms, finding a vacant space was incredibly difficult due to a lack of cooperation from the hostel clerk.
+* **Roommate Compatibility:** Students had no way of knowing who their potential roommates or seatmates would be, making compatibility a gamble.
+* **Mess Management:** Handled entirely through manual paper registers that were highly prone to human error, often leading to students complaining about inflated charges at the end of the month.
+* **Missed Meals:** If a student was outside the hostel and could not return before the register closed, they would miss their meal entirely.
+* **Inefficient Complaints:** Submitting student complaints through physical forms was slow and inefficient.
+
+To solve these problems, we digitized the entire ecosystem into a Java-based web application, allowing students to seamlessly manage room changes, track mess attendance, and submit complaints digitally with just a single click.
+
+---
+
+## 🚀 Features
+
+* **Transparent Room Allocation:** View real-time availability of vacant rooms and check the profiles of current occupants before applying.
+* **Peer Rating System:** Rate and review previous roommates to help guide fellow students and foster a more compatible living environment.
+* **Digital Complaint Resolution:** Submit and track complaints directly to the hostel administration through a streamlined online system.
+* **Smart Mess Management:** Mark daily mess attendance digitally to ensure accurate billing and avoid missing meals.
+* **Clerk Dashboard:** Empower administrators with centralized room management capabilities and the ability to seamlessly upload new weekly mess menus.
 
 ---
 
 ## 💻 Tech Stack
 
-* **Backend:** Java 21, Jakarta Servlets, JSP
+* **Backend:** Java Servlets, JSP
+* **Architecture:** MVC Architecture
 * **Database:** PostgreSQL
-* **Frontend:** HTML, **Tailwind CSS** (for modern UI), JavaScript
-* **Build Tool:** Apache Maven
-* **Server:** Apache Tomcat 10.1+ (Jakarta EE 10 compatible)
+* **Frontend:** Tailwind CSS
 
 ---
 
