@@ -115,4 +115,48 @@ public class MessAttendanceDAO {
         return saved;
     }
 
+    /**
+     * Fetches today's attendance for all students for the given meal type (AFTERNOON or EVENING).
+     * Returns a List of Maps with keys: id, name, attended, saved
+     */
+    public java.util.List<java.util.Map<String, Object>> getAllStudentsAttendanceToday(String mealType) {
+        java.util.List<java.util.Map<String, Object>> list = new java.util.ArrayList<>();
+        try {
+            java.time.LocalDate today = java.time.LocalDate.now();
+            int day   = today.getDayOfMonth();
+            int month = today.getMonthValue();
+            int year  = today.getYear();
+
+            String mealCol  = mealType.equalsIgnoreCase("AFTERNOON") ? "afternoon" : "evening";
+            String savedCol = mealCol + "_saved";
+
+            Connection conn = DBConnection.getConnection();
+            // Left join so students who haven't submitted yet also appear
+            String sql = "SELECT u.id, u.full_name, " +
+                         "       COALESCE(ma." + mealCol  + ", false) AS attended, " +
+                         "       COALESCE(ma." + savedCol + ", false) AS saved " +
+                         "FROM users u " +
+                         "LEFT JOIN mess_attendance ma " +
+                         "  ON u.id = ma.student_id AND ma.day = ? AND ma.month = ? AND ma.year = ? " +
+                         "WHERE u.role = 'STUDENT' " +
+                         "ORDER BY u.full_name";
+            PreparedStatement pst = conn.prepareStatement(sql);
+            pst.setInt(1, day);
+            pst.setInt(2, month);
+            pst.setInt(3, year);
+            ResultSet rs = pst.executeQuery();
+            while (rs.next()) {
+                java.util.Map<String, Object> row = new java.util.LinkedHashMap<>();
+                row.put("id",       rs.getInt("id"));
+                row.put("name",     rs.getString("full_name"));
+                row.put("attended", rs.getBoolean("attended"));
+                row.put("saved",    rs.getBoolean("saved"));
+                list.add(row);
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return list;
+    }
+
 }

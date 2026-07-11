@@ -25,6 +25,7 @@ To solve these problems, we digitized the entire ecosystem into a Java-based web
 * **Digital Complaint Resolution:** Submit and track complaints directly to the hostel administration through a streamlined online system.
 * **Smart Mess Management:** Mark daily mess attendance digitally to ensure accurate billing and avoid missing meals.
 * **Clerk Dashboard:** Empower administrators with centralized room management capabilities and the ability to seamlessly upload new weekly mess menus.
+* **Real-Time Attendance View:** Allow the clerk to view today's mess attendance within designated time windows — 1:30–2:30 PM for afternoon and 5:30–6:30 PM for evening meals.
 
 ---
 

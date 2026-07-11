@@ -110,13 +110,16 @@
                                             <h3 class="text-xl font-bold text-slate-900 mb-2">Mess Menu</h3>
                                             <p class="text-gray-500 text-sm mb-4">Upload the weekly mess menu for
                                                 students to see.</p>
-                                            <div class="flex gap-2">
+                                            <div class="flex flex-wrap gap-2">
                                                 <button onclick="document.getElementById('messMenuInput').click()"
                                                     class="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition">Upload
                                                     Menu</button>
                                                 <button onclick="viewMessMenu()"
                                                     class="border border-slate-300 text-slate-700 hover:bg-slate-50 px-4 py-2 rounded-lg text-sm font-medium transition">View
                                                     Menu</button>
+                                                <button id="viewAttendanceBtn" onclick="viewAttendance()"
+                                                    class="border border-emerald-300 text-emerald-700 hover:bg-emerald-50 px-4 py-2 rounded-lg text-sm font-medium transition">View
+                                                    Attendance</button>
                                                 <input type="file" id="messMenuInput" accept="image/*" class="hidden"
                                                     onchange="handleMessMenuUpload(event)">
                                             </div>
@@ -298,6 +301,50 @@
 
                     function closeMessMenu(event) {
                         document.getElementById('messMenuModal').classList.add('hidden');
+                    }
+
+                    function viewAttendance() {
+                        const now = new Date();
+                        const h = now.getHours();
+                        const m = now.getMinutes();
+                        const totalMins = h * 60 + m;
+
+                        // Afternoon window: 13:30 – 14:30 (90 min to 150 min past midnight)
+                        const afternoonStart = 13 * 60 + 30;
+                        const afternoonEnd   = 14 * 60 + 30;
+                        // Evening window: 17:30 – 18:30
+                        const eveningStart   = 17 * 60 + 30;
+                        const eveningEnd     = 18 * 60 + 30;
+
+                        const inAfternoon = totalMins >= afternoonStart && totalMins < afternoonEnd;
+                        const inEvening   = totalMins >= eveningStart   && totalMins < eveningEnd;
+
+                        if (inAfternoon) {
+                            window.location.href = 'admin-attendance?meal=AFTERNOON';
+                        } else if (inEvening) {
+                            window.location.href = 'admin-attendance?meal=EVENING';
+                        } else {
+                            // Determine what the next window is for a helpful message
+                            let nextWindow = '';
+                            if (totalMins < afternoonStart) {
+                                nextWindow = 'Afternoon attendance is viewable from 1:30 PM to 2:30 PM.';
+                            } else if (totalMins < eveningStart) {
+                                nextWindow = 'Evening attendance is viewable from 5:30 PM to 6:30 PM.';
+                            } else {
+                                nextWindow = 'Attendance viewing opens again tomorrow at 1:30 PM.';
+                            }
+                            Swal.fire({
+                                icon: 'info',
+                                title: 'Please Wait',
+                                text: 'Students are still marking their attendance. ' + nextWindow,
+                                confirmButtonColor: '#1e293b',
+                                customClass: {
+                                    popup: 'rounded-2xl shadow-xl border border-gray-200 max-w-sm p-7',
+                                    title: 'text-lg font-bold text-slate-900',
+                                    htmlContainer: 'text-sm text-gray-500 mt-2'
+                                }
+                            });
+                        }
                     }
                 </script>
             </body>
