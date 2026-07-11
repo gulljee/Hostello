@@ -12,10 +12,17 @@ public class DBConnection {
         } else {
             try {
                 Class.forName("org.postgresql.Driver");
-                // Database aur user details
-                String url = "jdbc:postgresql://localhost:5432/hostel_db";
-                String user = "postgres";
-                String password = "myPostgres";
+                
+                java.util.Properties props = new java.util.Properties();
+                java.io.InputStream in = Thread.currentThread().getContextClassLoader().getResourceAsStream("config.properties");
+                if (in == null) {
+                    throw new RuntimeException("Could not find config.properties on classpath");
+                }
+                props.load(in);
+                
+                String url = props.getProperty("db.url");
+                String user = props.getProperty("db.user");
+                String password = props.getProperty("db.password");
 
                 connection = DriverManager.getConnection(url, user, password);
             } catch (Exception e) {
