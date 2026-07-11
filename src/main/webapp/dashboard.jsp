@@ -118,7 +118,7 @@
                                                     class="border border-slate-300 text-slate-700 hover:bg-slate-50 px-4 py-2 rounded-lg text-sm font-medium transition">View
                                                     Menu</button>
                                                 <button id="viewAttendanceBtn" onclick="viewAttendance()"
-                                                    class="border border-emerald-300 text-emerald-700 hover:bg-emerald-50 px-4 py-2 rounded-lg text-sm font-medium transition">View
+                                                    class="border border-slate-300 text-slate-700 hover:bg-slate-50 px-4 py-2 rounded-lg text-sm font-medium transition">View
                                                     Attendance</button>
                                                 <input type="file" id="messMenuInput" accept="image/*" class="hidden"
                                                     onchange="handleMessMenuUpload(event)">
