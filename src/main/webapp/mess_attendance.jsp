@@ -26,31 +26,6 @@
     LocalTime eveningCutoff   = LocalTime.of(18, 30);
     int todayDay = today.getDayOfMonth();
 
-    // Prices are fixed per day-of-week (Mon=1 … Sun=7) using a fixed seed,
-    java.util.Random rng = new java.util.Random(0xC0FFEEL);
-    int[] afternoonByWeekday = new int[8]; // index 1=Mon … 7=Sun
-    int[] eveningByWeekday   = new int[8];
-    for (int w = 1; w <= 7; w++) {
-        afternoonByWeekday[w] = 100 + rng.nextInt(151); // 100-250
-        eveningByWeekday[w]   = 100 + rng.nextInt(151);
-    }
-    // Build per-day lookup arrays for convenience in JSP loops
-    int[] afternoonPrices = new int[daysInMonth + 1];
-    int[] eveningPrices   = new int[daysInMonth + 1];
-    for (int d = 1; d <= daysInMonth; d++) {
-        int dow = yearMonth.atDay(d).getDayOfWeek().getValue(); // 1=Mon, 7=Sun
-        afternoonPrices[d] = afternoonByWeekday[dow];
-        eveningPrices[d]   = eveningByWeekday[dow];
-    }
-
-    // Calculate total bill from saved attendance
-    int totalBill = 0;
-    int attendedMeals = 0;
-    for (int d = 1; d <= daysInMonth; d++) {
-        if (savedAttendance.contains(d + "_AFTERNOON")) { totalBill += afternoonPrices[d]; attendedMeals++; }
-        if (savedAttendance.contains(d + "_EVENING"))   { totalBill += eveningPrices[d];   attendedMeals++; }
-    }
-
     // Server-side cutoff flags for today
     boolean aftCutoffPassed = nowTime.compareTo(afternoonCutoff) >= 0;
     boolean eveCutoffPassed = nowTime.compareTo(eveningCutoff)   >= 0;
@@ -114,15 +89,10 @@
         <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-8">
             <div>
                 <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-1">Mess Attendance</h1>
-                <p class="text-gray-500 text-sm">Mark your meals for <strong><%= yearMonth.getMonth() %> <%= yearMonth.getYear() %></strong>. Prices vary daily.</p>
-            </div>
-            <!-- Bill summary -->
-            <div class="bg-white border border-gray-200 rounded-xl px-6 py-4 min-w-[210px] shadow-sm">
-                <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1">Monthly Bill</p>
-                <p class="text-2xl font-bold text-orange-600">Rs <%= totalBill %></p>
-                <p class="text-xs text-gray-400 mt-1"><%= attendedMeals %> meal<%= attendedMeals != 1 ? "s" : "" %> attended</p>
+                <p class="text-gray-500 text-sm">Mark your meals for <strong><%= yearMonth.getMonth() %> <%= yearMonth.getYear() %></strong>.</p>
             </div>
         </div>
+
 
         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
         <script>
@@ -163,7 +133,6 @@
                                     Evening
                                     <div class="text-gray-400 font-normal normal-case text-xs">until 6:30 PM</div>
                                 </th>
-                                <th class="py-3.5 px-3 sm:px-6 text-right">Day Bill</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-gray-100">
@@ -181,10 +150,6 @@
                             // Editable if not saved AND (future day, OR today before cutoff)
                             boolean afternoonEditable = !afternoonSaved && (isFuture || (isToday && !aftCutoffPassed));
                             boolean eveningEditable   = !eveningSaved   && (isFuture || (isToday && !eveCutoffPassed));
-
-                            int aftPrice = afternoonPrices[i];
-                            int evPrice  = eveningPrices[i];
-                            int dayBill  = (afternoonAttended ? aftPrice : 0) + (eveningAttended ? evPrice : 0);
 
                             String rowBg = isToday ? "bg-orange-50" : "hover:bg-slate-50";
                         %>
@@ -209,7 +174,6 @@
                                     <% } else { %>
                                         <span class="locked-dash" title="Deadline passed">&mdash;</span>
                                     <% } %>
-                                    <span class="text-xs text-gray-400 font-medium">Rs <%= aftPrice %></span>
                                 </div>
                             </td>
 
@@ -228,27 +192,11 @@
                                     <% } else { %>
                                         <span class="locked-dash" title="Deadline passed">&mdash;</span>
                                     <% } %>
-                                    <span class="text-xs text-gray-400 font-medium">Rs <%= evPrice %></span>
                                 </div>
-                            </td>
-
-                            <%-- DAY BILL --%>
-                            <td class="py-3.5 px-3 sm:px-6 text-right">
-                                <% if(dayBill > 0) { %>
-                                    <span class="font-semibold text-slate-700">Rs <%= dayBill %></span>
-                                <% } else { %>
-                                    <span class="text-gray-300">—</span>
-                                <% } %>
                             </td>
                         </tr>
                         <% } %>
                         </tbody>
-                        <tfoot>
-                            <tr class="bg-slate-50 border-t-2 border-gray-200">
-                                <td colspan="3" class="py-4 px-3 sm:px-6 font-semibold text-slate-700 text-sm">Total for <%= yearMonth.getMonth() %> <%= yearMonth.getYear() %></td>
-                                <td class="py-4 px-3 sm:px-6 text-right font-bold text-slate-900">Rs <%= totalBill %></td>
-                            </tr>
-                        </tfoot>
                     </table>
                 </div>
 
